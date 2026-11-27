@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cachelab"
+version = "0.1.0"
+description = "An original, from scratch parser for the JS5 game cache format"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Navid Khan" }]
+
+[project.scripts]
+cachelab = "cachelab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cachelab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

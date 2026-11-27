@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Never commit cache data or generated fixtures
+main_file_cache.*
+*.dat2
+demo-cache/
+test-cache/
+osrs-cache-download/
